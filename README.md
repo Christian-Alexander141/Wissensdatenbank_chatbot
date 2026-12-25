@@ -1,17 +1,11 @@
-# Wissensdatenbank_chatbot
-Wissensdatenbank ist ein Gandgeschribener Deterministischer Chatbot zur wissensverwaltung. 
-Anstelle davon Sprachmodelle mit RAG unkontroliiert in Vektordatenbanken suchen zu lassen 
-nutzt dieser Chatbot spezielle SMLs (kleine sprachmodelle) die speziell auf das formulieren von SQL 
-queris trainiert wurden. 
-Damit ermöglicht der Bot eine Ki gestütze verwaltung von wissen ohne die ungenauigkeit bestehender RAG Systeme.
+Hier ist eine überarbeitete Version mit korrigierter Rechtschreibung, Grammatik und Zeichensetzung:
 
-wärend Chatbots mit RAG anbindung meist sehr leistungsfähige sprachmodelle benötigen 
-- insbesondere wenn diese firmenweit und von mehreren personen glecihzeitig genutzt werden sollen - kann ein Determiisticher Cahtbot mit einem bruchteil der benötigten Hardwre-
-kapazität ähnlich gute ergebnisse zumindest in einigen bereichen erbringen. 
+# Wissensdatenbank-Chatbot
 
-Dies funktionier vorllem weil hierbei Sprachmodelle eingesetzt werden können die um ein 
-vielfaches kleiner und auf eine Sprache spezialisert sind.
+Der Wissensdatenbank-Chatbot ist ein manuell programmierter, deterministischer Chatbot zur Wissensverwaltung. Anstatt Sprachmodelle mit RAG unkontrolliert in Vektordatenbanken suchen zu lassen, nutzt dieser Chatbot spezielle SMLs (kleine Sprachmodelle), die gezielt auf die Formulierung von SQL-Abfragen trainiert wurden. Dadurch ermöglicht der Bot eine KI-gestützte Wissensverwaltung ohne die Ungenauigkeiten bestehender RAG-Systeme.
 
-Dieser Ansatzt findes sich auch in den modernen Mixture of Expersts Modellen (MOE) wieder, 
-bei denen von einer Großen Anzahl an parametern meist nur einge wenige pro aufgabe aktiv sind. 
-Die Modelle bestehen also aus Experten die je nach aufgabe angesprochen werden. 
+Während Chatbots mit RAG-Anbindung meist sehr leistungsfähige Sprachmodelle benötigen, insbesondere wenn sie firmenweit und von mehreren Personen gleichzeitig genutzt werden sollen, kann ein deterministischer Chatbot mit einem Bruchteil der erforderlichen Hardwarekapazität in einigen Bereichen ähnlich gute Ergebnisse erzielen.
+
+Dies funktioniert vor allem, weil Sprachmodelle eingesetzt werden können, die um ein Vielfaches kleiner und auf eine Sprache spezialisiert sind.
+
+Dieser Ansatz findet sich auch in modernen Mixture-of-Experts-Modellen (MoE) wieder. Bei diesen Modellen sind von einer großen Anzahl an Parametern meist nur wenige pro Aufgabe aktiv. Die Modelle bestehen aus verschiedenen Experten, die je nach Aufgabe aktiviert werden.
